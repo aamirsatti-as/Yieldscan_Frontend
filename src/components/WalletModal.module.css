@@ -1,0 +1,259 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--surface-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(1px);
+  animation: fadeIn 0.2s ease-out;
+}
+
+.modal {
+  background-color: var(--surface-dark);
+  border-radius: 16px;
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid var(--border-color);
+  animation: slideUp 0.3s ease-out forwards;
+  overflow: hidden;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.modalHeader h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.closeButton {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  transition: all var(--transition-speed);
+}
+
+.closeButton:hover {
+  background-color: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.modalContent {
+  padding: 1.5rem;
+}
+
+.modalDescription {
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.walletList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.walletButton {
+  display: flex;
+  align-items: center;
+  background-color: var(--surface-light);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1rem;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+  text-align: left;
+}
+
+.walletButton:hover {
+  background-color: var(--surface-hover);
+  transform: translateY(-2px);
+}
+
+.walletButton.connecting {
+  border-color: var(--primary-color);
+  background-color: rgba(108, 92, 231, 0.1);
+}
+
+.walletButton.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.walletButton.disabled:hover {
+  transform: none;
+  background-color: var(--surface-light);
+}
+
+.walletIcon {
+  font-size: 1.5rem;
+  margin-right: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+.walletIcon img {
+  width: 100%;
+  height: 100%;
+}
+.walletName {
+  font-weight: 600;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.unsupported {
+  font-weight: normal;
+  color: var(--text-tertiary);
+  font-size: 0.9em;
+}
+
+.loadingIndicator {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--border-color);
+  border-left-color: var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-left: auto;
+}
+
+.errorMessage {
+  background-color: rgba(255, 94, 91, 0.1);
+  border: 1px solid #ff5e5b;
+  border-radius: 12px;
+  color: #ff5e5b;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.modalFooter {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.25rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-tertiary);
+}
+
+.modalFooter a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.modalFooter a:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 480px) {
+  .modal {
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+}
+
+/* Additional utility classes used by ManualWalletModal */
+.header {
+  composes: modalHeader;
+}
+
+.content {
+  composes: modalContent;
+}
+
+.footer {
+  composes: modalFooter;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+  padding-right: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--surface-light);
+  color: var(--text-primary);
+}
+
+.primaryButton {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+
+.primaryButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.secondaryButton {
+  background: var(--surface-light);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+
+.errorText {
+  color: #ff5e5b;
+  margin-top: 0.5rem;
+}
+
+.helperText {
+  color: var(--text-tertiary);
+  margin-top: 0.5rem;
+}

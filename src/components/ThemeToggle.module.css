@@ -1,0 +1,59 @@
+.themeSelector {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.themeSelectorLabel {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.segmentedControl {
+  display: flex;
+  background-color: var(--surface-medium);
+  border-radius: var(--radius-md);
+  padding: 2px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.segment {
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-speed) ease;
+  border-radius: calc(var(--radius-md) - 2px);
+  position: relative;
+  white-space: nowrap;
+}
+
+.segment:hover {
+  color: var(--text-primary);
+  background-color: var(--surface-hover);
+}
+
+.segment.active {
+  background-color: var(--text-primary);
+  color: var(--surface-dark);
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Focus styles for accessibility */
+.segment:focus {
+  outline: none;
+}
+
+/* Smooth transitions for theme changes */
+.segment:active {
+  transform: scale(0.98);
+} 

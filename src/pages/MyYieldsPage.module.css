@@ -1,0 +1,1942 @@
+.container {
+  max-width: 1538px;
+  margin: 0 auto;
+  padding-top: 2rem;
+  margin-top: 15px;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.summaryCards {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.summaryCard {
+  background-color: var(--surface-dark);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+  flex: 1;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.summaryTitle {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.summaryAmount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.summarySubtext {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  font-weight: 400;
+  line-height: 1.3;
+  margin-top: 0.25rem;
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+.section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.sectionDescription {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.yieldGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.25rem;
+}
+
+.yieldCard {
+  background-color: var(--surface-dark);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s ease;
+}
+
+.yieldCard:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.assetHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.assetInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.assetIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+}
+
+.assetName {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.assetProtocol {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.assetApy {
+  text-align: right;
+}
+
+.apyValue {
+  font-weight: 700;
+  color: var(--success-color);
+  font-size: 1.25rem;
+}
+
+.apyLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+
+.assetBalances {
+  background-color: var(--surface-medium);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.balanceDetail {
+  line-height: 1.5;
+}
+
+.balanceLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+
+.balanceValue {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.balanceUsd {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.yieldDetails {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.yieldDetail {
+  flex: 1;
+  padding: 0.75rem;
+  background-color: var(--surface-medium);
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+.yieldLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  margin-bottom: 0.25rem;
+}
+
+.yieldValue {
+  font-weight: 700;
+  color: var(--success-color);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+}
+
+.optimizationsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.25rem;
+}
+
+.optimizationCard {
+  background-color: var(--surface-dark);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s ease;
+}
+
+.optimizationCard:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.optimizationHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.optimizationTitle {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.comparisonRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem;
+  background-color: var(--surface-medium);
+  border-radius: var(--radius-md);
+}
+
+.currentOption, .betterOption {
+  text-align: center;
+  flex: 1;
+}
+
+.betterOption {
+  color: var(--success-color);
+}
+
+.optionProtocol {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.optionApy {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0.25rem 0;
+}
+
+.optionLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+
+.comparisonArrow {
+  font-size: 1.5rem;
+  color: var(--text-tertiary);
+  margin: 0 0.5rem;
+}
+
+.optimizationBenefit {
+  background-color: rgba(0, 230, 121, 0.1);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.benefitLabel {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.benefitValue {
+  font-weight: 700;
+  color: var(--success-color);
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+}
+
+.optimizeButton {
+  position: relative;
+  cursor: help;
+}
+
+.optimizeTooltip {
+  visibility: hidden;
+  position: absolute;
+  z-index: 999999;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 280px;
+  max-width: 90vw;
+  background-color: #2D3748;
+  color: #fff;
+  text-align: left;
+  border-radius: 6px;
+  padding: 12px 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  opacity: 0;
+  transition: all 0.2s ease;
+  pointer-events: none;
+  word-wrap: break-word;
+}
+
+.optimizeTooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: #2D3748 transparent transparent transparent;
+}
+
+.optimizeButton:hover .optimizeTooltip {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(-50%) translateY(-5px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.tooltipTitle {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 13px;
+  letter-spacing: 0.01em;
+  color: #E2E8F0;
+}
+
+.tooltipContent {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #CBD5E0;
+  font-weight: 400;
+}
+
+.tooltipRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.tooltipRow:last-child {
+  margin-bottom: 0;
+}
+
+.tooltipLabel {
+  color: #A0AEC0;
+  font-weight: 500;
+}
+
+.tooltipValue {
+  color: #E2E8F0;
+  font-weight: 600;
+  text-align: right;
+  flex: 1;
+  margin-left: 8px;
+}
+
+.tooltipProtocolValue {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  flex: 1;
+  margin-left: 8px;
+}
+
+.tooltipProtocolValue span {
+  color: #E2E8F0;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.loadingSpinner {
+  width: 3rem;
+  height: 3rem;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  border-left-color: var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+.loadingText {
+  color: var(--text-secondary);
+}
+
+.error {
+  background-color: rgba(255, 94, 91, 0.1);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  color: var(--error-color);
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.emptyState {
+  background-color: var(--surface-dark);
+  border-radius: var(--radius-md);
+  padding: 2.5rem;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.emptyState h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.emptyState p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.exploreButton {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.exploreButton:hover {
+  filter: brightness(1.1);
+}
+
+.cardActions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.withdrawButton {
+  background-color: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.withdrawButton:hover {
+  background-color: #e5e7eb;
+}
+
+.withdrawInputContainer {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+}
+
+.withdrawInput {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.withdrawButtonGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.withdrawConfirmButton {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.withdrawConfirmButton:hover {
+  background-color: #4338ca;
+}
+
+.withdrawConfirmButton:disabled {
+  background-color: #a5a5a5;
+  cursor: not-allowed;
+}
+
+.withdrawCancelButton {
+  background-color: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.successMessage {
+  color: #22c55e;
+  font-size: 14px;
+  margin-top: 4px;
+  text-align: center;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .summaryCards {
+    flex-direction: column;
+  }
+  
+  .yieldGrid, .optimizationsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .comparisonRow {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .comparisonArrow {
+    transform: rotate(90deg);
+  }
+  
+  .filtersContainer {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .filterItem {
+    width: 100%;
+  }
+}
+
+.assetDetails {
+  display: flex;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.assetChain {
+    font-size: 0.7rem;
+    background-color: var(--surface-medium);
+    padding: 0.15rem 0.4rem;
+    border-radius: 0.25rem;
+    color: var(--text-tertiary)
+}
+
+/* Slimmer Card Layout */
+.yieldCardSlim {
+  background: var(--surface-dark);
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  transition: all 0.2s ease;
+  border: 1px solid var(--border-color);
+  font-size: 14px;
+}
+
+.yieldCardSlim:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Top section with asset info and APY */
+.cardTopSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.assetInfoSlim {
+  display: flex;
+  align-items: center;
+}
+
+.assetIconWrapper {
+  position: relative;
+  min-width: 32px;
+}
+
+.assetIconSmall {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.assetNameBold {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.detailsRow {
+  display: flex;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.protocolBadge, .chainBadge {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--surface-medium);
+  color: var(--text-tertiary);
+}
+
+.chainBadge {
+  background: rgba(3, 105, 161, 0.15);
+  color: #60a5fa;
+}
+
+.apyBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.apyValue {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--success-color);
+}
+
+.apyLabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  letter-spacing: 0.5px;
+}
+
+/* Middle section - balances and yields */
+.cardMiddleSection {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.balanceColumn {
+  display: flex;
+  flex-direction: column;
+}
+
+.balanceAmount {
+  font-weight: 500;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.balanceUsd {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 3px;
+}
+
+.yieldsColumn {
+  text-align: right;
+}
+
+.yieldRow {
+  display: flex;
+  gap: 5px;
+  justify-content: flex-end;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.yieldRow span:first-child {
+  color: var(--text-tertiary);
+}
+
+
+.yearlyYield {
+  font-weight: 500;
+  font-family: var(--font-mono);
+}
+
+/* Button row */
+.cardActionRow {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.cardActionSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.optimizationBanner {
+  display: none; /* Remove the old bulky banner */
+}
+
+/* Special optimize button with inline info */
+.actionButtonOptimize {
+  display: none;
+}
+
+.actionButtonOptimize:hover {
+  display: none;
+}
+
+.actionButtonOptimize::before {
+  display: none;
+}
+
+.actionButtonOptimize:hover::before {
+  display: none;
+}
+
+.optimizeButtonContent {
+  display: none;
+}
+
+.optimizeMainText {
+  display: none;
+}
+
+.optimizeSubText {
+  display: none;
+}
+
+/* Compact optimization hint below buttons */
+.optimizationHint {
+  display: none; /* Remove this since details are now in tooltip */
+}
+
+.protocolTransition {
+  font-weight: 600;
+  color: var(--success-color);
+  font-size: 11px;
+}
+
+.additionalEarningsHint {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+/* Regular action buttons */
+.actionButton, .actionButtonAccent {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-height: 40px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  letter-spacing: 0.25px;
+}
+
+.actionButton::before, .actionButtonAccent::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+  transition: left 0.4s;
+}
+
+.actionButton:hover::before, .actionButtonAccent:hover::before {
+  left: 100%;
+}
+
+.actionButton {
+  background: var(--surface-medium);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.actionButton:hover {
+  background: var(--surface-light);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  color: var(--text-primary);
+}
+
+.actionButton:active {
+  transform: translateY(0);
+}
+
+.actionButtonAccent {
+  background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+  color: white;
+}
+
+.actionButtonAccent:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.actionButtonAccent:active {
+  transform: translateY(0);
+}
+
+.buttonIcon {
+  font-size: 0.9rem;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+/* Withdraw panel */
+.withdrawPanel {
+  width: 100%;
+}
+
+.withdrawInputRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.withdrawInputSlim {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: var(--surface-medium);
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.withdrawInputSlim::placeholder {
+  color: var(--text-tertiary);
+}
+
+.inputActions {
+  display: flex;
+  gap: 4px;
+}
+
+.confirmBtn, .cancelBtn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.confirmBtn {
+  background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+  color: white;
+}
+
+.confirmBtn:hover {
+  filter: brightness(1.1);
+}
+
+.confirmBtn:disabled {
+  background: rgba(79, 70, 229, 0.3);
+  cursor: not-allowed;
+}
+
+.cancelBtn {
+  background-color: var(--surface-medium);
+  color: var(--text-secondary);
+}
+
+.cancelBtn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+}
+
+.successBadge {
+  font-size: 12px;
+  color: var(--success-color);
+  text-align: center;
+  padding: 4px 0;
+}
+
+/* Compact optimization card */
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.assetInfoCompact {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.assetIconWrapper {
+  position: relative;
+  margin-right: 10px;
+}
+
+.assetIconSmall {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.chainIconOverlay {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--surface-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+.arrowIcon, .arrowRightIcon {
+  color: var(--primary-color);
+}
+
+.improvementBadge {
+  background: linear-gradient(135deg, var(--success-color), #00c866);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.5rem;
+  border-radius: 1rem;
+}
+
+.protocolComparison {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+}
+
+.protocolItem {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.protocolLabel {
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+  margin-bottom: 0.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.protocolDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.arrowContainer {
+  padding: 0 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrowIcon, .arrowRightIcon {
+  color: var(--primary-color);
+}
+
+.protocolName {
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.currentApy {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.betterApy {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--success-color);
+  font-weight: 700;
+}
+
+.benefitRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background-color: rgba(0, 230, 121, 0.08);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+}
+
+.benefitAmount {
+  color: var(--success-color);
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+.optimizeButtonCompact {
+  padding: 0.6rem;
+  background: linear-gradient(135deg, 
+    rgba(34, 197, 94, 0.1), 
+    rgba(34, 197, 94, 0.15)
+  );
+  color: #22c55e;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 2.5rem;
+}
+
+.optimizeButtonCompact:hover {
+  background: linear-gradient(135deg, 
+    rgba(34, 197, 94, 0.2), 
+    rgba(34, 197, 94, 0.25)
+  );
+  border-color: rgba(34, 197, 94, 0.5);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+}
+
+.optimizeButtonCompact:disabled {
+  background: linear-gradient(135deg, #2a2a2a, #3a3a3a);
+  color: var(--text-tertiary);
+  cursor: not-allowed;
+  filter: none;
+  transform: none;
+}
+
+.loadingContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.loadingIndicatorSmall {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-left-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.optimizationEmptyState {
+  background-color: rgba(0, 230, 121, 0.08);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(0, 230, 121, 0.2);
+  padding: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.optimizationEmptyContent {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.optimizationEmptyIcon {
+  background: linear-gradient(135deg, #0de370, #11a257);
+  min-width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: white;
+  box-shadow: 0 4px 8px rgba(13, 227, 112, 0.2);
+}
+
+.optimizationEmptyText h3 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+  color: var(--text-primary);
+}
+
+.optimizationEmptyText p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Responsive styles */
+@media (max-width: 640px) {
+  .optimizationEmptyContent {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+  
+  .optimizationEmptyIcon {
+    margin-bottom: 0.25rem;
+  }
+}
+
+.networkFilterContainer {
+  margin-bottom: 1.5rem;
+}
+
+.networkSelector,
+.protocolSelector {
+  /* Any specific styling for selectors */
+}
+
+.filtersContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.filterItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.searchAndViewGroup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Ensure SearchBar (middle child) has proper spacing in the group */
+.searchAndViewGroup > *:nth-child(2) {
+  flex-grow: 1;
+  max-width: 400px;
+  min-width: 200px;
+}
+
+.protocolSearchViewGroup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Ensure SearchBar (middle child) has proper spacing in the group */
+.protocolSearchViewGroup > *:nth-child(2) {
+  flex-grow: 1;
+  max-width: 400px;
+  min-width: 200px;
+}
+
+.viewToggleContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-direction: row;
+}
+
+.filterItem:last-child {
+  margin-left: auto;
+}
+
+/* Responsive design for filters */
+@media (max-width: 1024px) {
+  .searchAndViewGroup {
+    gap: 0.75rem;
+  }
+  
+  .searchAndViewGroup > *:last-child {
+    max-width: 300px;
+    min-width: 150px;
+  }
+  
+  .protocolSearchViewGroup {
+    gap: 0.75rem;
+  }
+  
+  .protocolSearchViewGroup > *:nth-child(2) {
+    max-width: 300px;
+    min-width: 150px;
+  }
+}
+
+@media (max-width: 900px) {
+  .filtersContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 1rem;
+    align-items: end;
+  }
+  
+  /* Network selector takes first column */
+  .filterItem {
+    margin-left: 0 !important;
+    grid-column: 1;
+    grid-row: 1;
+  }
+  
+  .protocolSearchViewGroup {
+    display: contents;
+  }
+  
+  /* ViewToggle is hidden */
+  .protocolSearchViewGroup > *:nth-child(1) {
+    display: none;
+  }
+  
+  /* SearchBar goes to second row, spans both columns */
+  .protocolSearchViewGroup > *:nth-child(2) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  
+  /* ProtocolSelector goes to first row, second column */
+  .protocolSearchViewGroup > *:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .filtersContainer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .searchAndViewGroup {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .protocolSearchViewGroup {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .filterItem {
+    margin-left: 0 !important;
+  }
+  
+  .searchAndViewGroup > *:last-child {
+    max-width: none;
+    min-width: auto;
+    width: 100%;
+  }
+  
+  .protocolSearchViewGroup > *:nth-child(2) {
+    max-width: none;
+    min-width: auto;
+    width: 100%;
+  }
+}
+
+.filteredEmptyState {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+  border-radius: var(--radius-lg);
+  background-color: var(--surface-dark);
+  margin: 1rem 0;
+}
+
+.filteredEmptyContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 450px;
+  padding: 1rem;
+}
+
+.filteredEmptyIcon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.filteredEmptyText h3 {
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.filteredEmptyText p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.resetFiltersButton {
+  padding: 8px 16px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.resetFiltersButton:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Updated styles for the lifetime hero section with smaller text */
+.lifetimeHero {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+}
+
+.lifetimeContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.lifetimeLabelContainer {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.lifetimeLabel {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  margin-right: 10px;
+}
+
+.lifetimeBadge {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+}
+
+.lifetimeAmount {
+  color: white;
+  font-size: 38px;
+  font-weight: 700;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  animation: fadeInPulse 1s ease-out;
+}
+
+/* Updated styles for the summary cards - smaller size */
+.summaryCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.summaryCard {
+  background: var(--surface-dark);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.summaryCard:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.summaryTitle {
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.summaryAmount {
+  color: var(--text-primary);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Animation for the lifetime earnings amount */
+@keyframes fadeInPulse {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.earningsSnapshot {
+  display: flex;
+  gap: 1rem;
+  background: var(--surface-medium);
+  border-radius: var(--radius-md);
+  padding: 0.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.earningsItem {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.earningsLabel {
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+  margin-right: 0.5rem;
+}
+
+.earningsValue {
+  font-weight: 700;
+  color: var(--success-color);
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+}
+
+/* Add these styles for the LockAPY modal */
+
+.explanationBox {
+  background-color: var(--surface-medium);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-color);
+  font-size: 12px;
+}
+
+.explanationBox p {
+  margin: 0.75rem 0;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.explanationBox p:first-child {
+  margin-top: 0;
+}
+
+.explanationBox p:last-child {
+  margin-bottom: 0;
+}
+
+.lockDetailsBox {
+  background-color: var(--surface-dark);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.lockDetailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.lockDetailRow:last-child {
+  margin-bottom: 0;
+}
+
+.lockDetailLabel {
+  color: var(--text-tertiary);
+}
+
+.lockDetailValue {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  color: var(--text-primary);
+}
+
+.sectionTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+/* End of LockAPY modal styles */
+
+/* Basic Modal Structure Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.modalContent {
+  background-color: var(--surface-dark);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  border: 1px solid var(--border-color);
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: var(--text-tertiary);
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+.closeButton:hover {
+  background-color: var(--surface-medium);
+  color: var(--text-primary);
+}
+
+.modalHeader {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.modalTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 0;
+  color: var(--text-primary);
+  margin-bottom: 0px !important;
+}
+
+.modalBody {
+  padding: 1.5rem;
+}
+
+.modalSection {
+  margin-bottom: 1.5rem;
+}
+
+.modalSection:last-child {
+  margin-bottom: 0;
+}
+
+.modalFooter {
+  padding: 1.5rem;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.cancelButton {
+  background-color: var(--surface-medium);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cancelButton:hover {
+  background-color: var(--surface-light);
+}
+
+.confirmButton {
+  background: linear-gradient(135deg, 
+    rgba(34, 197, 94, 0.1), 
+    rgba(34, 197, 94, 0.15)
+  );
+  color: #22c55e;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+}
+
+.confirmButton:hover {
+  background: linear-gradient(135deg, 
+    rgba(34, 197, 94, 0.2), 
+    rgba(34, 197, 94, 0.25)
+  );
+  border-color: rgba(34, 197, 94, 0.5);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+}
+
+.confirmButton:disabled,
+.cancelButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.assetInfoLarge {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.assetIconWrapperLarge {
+  position: relative;
+  margin-right: 1rem;
+}
+
+.assetIconMedium {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+}
+
+.assetNameBold {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.assetBalance {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* End of Basic Modal Structure Styles */
+
+/* Modal footer with centered large button */
+.modalFooterCentered {
+  padding: 1.5rem;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: center;
+}
+
+.lockButton {
+  background: linear-gradient(135deg, 
+    rgba(139, 92, 246, 0.1), 
+    rgba(139, 92, 246, 0.15)
+  );
+  color: #8b5cf6;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  padding: 1rem 2.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 80%;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+}
+
+.lockButton:hover {
+  background: linear-gradient(135deg, 
+    rgba(139, 92, 246, 0.2), 
+    rgba(139, 92, 246, 0.25)
+  );
+  border-color: rgba(139, 92, 246, 0.5);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+}
+
+.lockButton:active {
+  transform: translateY(0);
+}
+
+.lockButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Chain icon styles for Lock APY Modal */
+.chainIconOverlayLarge {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--surface-dark);
+  box-shadow: var(--shadow-sm);
+}
+
+.chainIconSmall {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.chainIconTiny {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.assetChainRow {
+  display: flex;
+  align-items: center;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.4rem;
+}
+
+.protocolRow {
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Light theme specific overrides for better YieldCard colors */
+[data-theme="light"] .yieldCard {
+  background: #FFFFFF;
+  border: 1px solid rgba(108, 92, 231, 0.12);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme="light"] .yieldCard:hover {
+  box-shadow: 0 8px 25px rgba(108, 92, 231, 0.15), 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+[data-theme="light"] .yieldCardSlim {
+  background: #FFFFFF;
+  border: 1px solid rgba(108, 92, 231, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.08);
+  background-image: 
+    radial-gradient(circle at 95% 5%, rgba(108, 92, 231, 0.02) 0%, transparent 50%),
+    radial-gradient(circle at 5% 95%, rgba(0, 206, 206, 0.02) 0%, transparent 50%);
+}
+
+[data-theme="light"] .yieldCardSlim:hover {
+  box-shadow: 0 8px 25px rgba(108, 92, 231, 0.15), 0 3px 10px rgba(0, 0, 0, 0.1);
+  border-color: rgba(108, 92, 231, 0.25);
+  transform: translateY(-2px);
+}
+
+[data-theme="light"] .assetBalances {
+  background: linear-gradient(135deg, rgba(108, 92, 231, 0.04) 0%, rgba(0, 206, 206, 0.03) 100%);
+  border: 1px solid rgba(108, 92, 231, 0.08);
+}
+
+[data-theme="light"] .yieldDetail {
+  background: linear-gradient(135deg, rgba(108, 92, 231, 0.04) 0%, rgba(0, 206, 206, 0.03) 100%);
+  border: 1px solid rgba(108, 92, 231, 0.08);
+}
+
+[data-theme="light"] .optimizationCard {
+  background: #FFFFFF;
+  border: 1px solid rgba(108, 92, 231, 0.12);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme="light"] .optimizationCard:hover {
+  box-shadow: 0 8px 25px rgba(108, 92, 231, 0.15), 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+[data-theme="light"] .protocolBadge {
+  background: linear-gradient(135deg, rgba(108, 92, 231, 0.08) 0%, rgba(0, 206, 206, 0.06) 100%);
+  color: rgba(108, 92, 231, 0.9);
+  border: 1px solid rgba(108, 92, 231, 0.15);
+}
+
+[data-theme="light"] .chainBadge {
+  background: linear-gradient(135deg, rgba(0, 206, 206, 0.08) 0%, rgba(108, 92, 231, 0.06) 100%);
+  color: rgba(0, 206, 206, 0.9);
+  border: 1px solid rgba(0, 206, 206, 0.15);
+}
+
+[data-theme="light"] .apyBadge {
+}
+
+[data-theme="light"] .summaryCard {
+  background: #FFFFFF;
+  border: 1px solid rgba(108, 92, 231, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.08);
+  background-image: 
+    radial-gradient(circle at 90% 10%, rgba(108, 92, 231, 0.02) 0%, transparent 40%);
+}
+
+[data-theme="light"] .summaryCard:hover {
+  box-shadow: 0 6px 20px rgba(108, 92, 231, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="light"] .lifetimeHero {
+  background: linear-gradient(135deg, 
+    rgba(108, 92, 231, 0.06) 0%, 
+    rgba(0, 206, 206, 0.04) 50%, 
+    rgba(0, 230, 121, 0.03) 100%);
+  border: 1px solid rgba(108, 92, 231, 0.12);
+}
+
+[data-theme="light"] .optimizationBanner {
+  background: linear-gradient(135deg, rgba(0, 230, 121, 0.06) 0%, rgba(108, 92, 231, 0.04) 100%);
+  border: 1px solid rgba(0, 230, 121, 0.15);
+}
+
+[data-theme="light"] .cardMiddleSection {
+}
+
+.actionButtonAccent {
+  width: 100%;
+  max-width: 100% !important;
+  font-size: 13px !important;
+}
+
+.optimizeButton {
+  background: linear-gradient(135deg, 
+    rgba(34, 197, 94, 0.1), 
+    rgba(34, 197, 94, 0.15)
+  );
+  color: #22c55e;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  padding: 1rem 2.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 80%;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+}
+
+.optimizeButton:hover {
+  background: linear-gradient(135deg, 
+    rgba(34, 197, 94, 0.2), 
+    rgba(34, 197, 94, 0.25)
+  );
+  border-color: rgba(34, 197, 94, 0.5);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+}
+
+.optimizeButton:active {
+  transform: translateY(0);
+}
+
+.optimizeButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.filterLabel {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+

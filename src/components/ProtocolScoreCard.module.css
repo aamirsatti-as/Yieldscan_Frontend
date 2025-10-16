@@ -1,0 +1,447 @@
+.container {
+  background-color: var(--surface-dark);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  margin: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.header {
+  padding: 1.1rem 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+  background: linear-gradient(to right, rgba(59, 130, 246, 0.1), rgba(16, 185, 129, 0.1));
+}
+
+.header h2 {
+  margin: 0 0 0.2rem;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+.scoreTable {
+  width: 100%;
+}
+
+/* Portfolio Risk Header Styles */
+.portfolioRiskHeader {
+  padding: 1.25rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+  background: linear-gradient(to right, rgba(59, 130, 246, 0.05), rgba(16, 185, 129, 0.05));
+}
+
+.portfolioRiskHeader h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.portfolioRiskScore {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: var(--font-mono, monospace);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  color: white;
+  margin-bottom: 0.5rem;
+  min-width: 4rem;
+  text-align: center;
+}
+
+.portfolioRiskDescription {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.tableHeader {
+  display: flex;
+  padding: 0.6rem 1rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tableHeader > div {
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tableBody {
+  padding: 0;
+}
+
+.tableRow {
+  display: flex;
+  padding: 0.65rem 1rem;
+  align-items: center;
+  transition: background-color 0.2s;
+}
+
+.tableRow:not(:last-child) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.tableRow:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.protocolColumn {
+  width: 25%;
+  min-width: 120px;
+}
+
+.scoreColumn {
+  width: 25%;
+  min-width: 100px;
+}
+
+.indicatorColumn {
+  width: 25%;
+  min-width: 100px;
+  display: flex;
+  align-items: center;
+}
+
+.riskExposureColumn {
+  width: 25%;
+  min-width: 100px;
+  display: flex;
+  align-items: center;
+}
+
+.protocolName {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+}
+
+.trustScoreValue {
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: var(--font-mono, monospace);
+  border-radius: 4px;
+  padding: 0.2rem 0.4rem;
+  color: white;
+  display: inline-block;
+  min-width: 2rem;
+  text-align: center;
+}
+
+.liquidityValue {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  font-family: var(--font-mono, monospace);
+}
+
+.exposureValue {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  font-family: var(--font-mono, monospace);
+}
+
+.excellent {
+  background: linear-gradient(to right, #0de370, #11a257);
+}
+
+.good {
+  background: linear-gradient(to right, #4ade80, #15803d);
+}
+
+.moderate {
+  background: linear-gradient(to right, #fbbf24, #b45309);
+}
+
+.caution {
+  background: linear-gradient(to right, #ef4444, #b91c1c);
+}
+
+.infoFooter {
+  padding: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.02);
+  border-top: 1px solid var(--border-color);
+}
+
+.legendItems {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-bottom: 0.6rem;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.scoreIndicator {
+  display: inline-block;
+  padding: 0.15rem 0.35rem;
+  border-radius: 3px;
+  font-weight: 600;
+  font-size: 0.7rem;
+  color: white;
+  min-width: 2rem;
+  text-align: center;
+}
+
+.infoIcon {
+  font-size: 0.8rem;
+  margin-right: 0.4rem;
+}
+
+.infoFooter p {
+  margin: 0;
+  color: var(--text-tertiary);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .container {
+    border-radius: 8px;
+    margin: 0;
+  }
+  
+  .portfolioRiskHeader {
+    padding: 1rem;
+  }
+  
+  .portfolioRiskScore {
+    font-size: 1.5rem;
+    padding: 0.4rem 0.8rem;
+  }
+  
+  .header {
+    padding: 1rem;
+  }
+  
+  .header h2 {
+    font-size: 1rem;
+  }
+  
+  .tableHeader, .tableRow {
+    padding: 0.6rem 0.8rem;
+  }
+  
+  .protocolColumn, .scoreColumn, .indicatorColumn, .riskExposureColumn {
+    min-width: auto;
+  }
+  
+  .protocolName {
+    font-size: 0.85rem;
+  }
+  
+  .trustScoreValue {
+    font-size: 0.85rem;
+  }
+  
+  .liquidityValue {
+    font-size: 0.85rem;
+  }
+  
+  .exposureValue {
+    font-size: 0.85rem;
+  }
+  
+  .legendItems {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+/* Custom Protocol Score CTA Styles */
+.protocolScoreCta {
+  position: relative;
+  background: linear-gradient(135deg, 
+    rgba(108, 92, 231, 0.08) 0%, 
+    rgba(59, 130, 246, 0.06) 50%, 
+    rgba(16, 185, 129, 0.08) 100%);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin: 0.75rem;
+  border: 1px solid rgba(108, 92, 231, 0.15);
+  overflow: hidden;
+  backdrop-filter: blur(5px);
+}
+
+.ctaContent {
+  position: relative;
+  z-index: 2;
+}
+
+.ctaHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.ctaIcon {
+  flex-shrink: 0;
+}
+
+.scoreCircle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-hover));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 12px rgba(108, 92, 231, 0.25);
+  animation: pulse 3s infinite;
+}
+
+.questionMark {
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+}
+
+.ctaText h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ctaText p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  max-width: 400px;
+}
+
+.ctaFeatures {
+  display: none;
+}
+
+.feature {
+  display: none;
+}
+
+.featureIcon {
+  display: none;
+}
+
+.ctaButton {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-hover));
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 12px rgba(108, 92, 231, 0.25);
+  position: relative;
+  overflow: hidden;
+  margin-left: auto;
+}
+
+.ctaButton::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: 0.6s;
+}
+
+.ctaButton:hover::before {
+  left: 100%;
+}
+
+.ctaButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(108, 92, 231, 0.4);
+}
+
+.buttonText {
+  position: relative;
+  z-index: 1;
+}
+
+.buttonIcon {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+.ctaButton:hover .buttonIcon {
+  transform: translateX(2px);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 2px 12px rgba(108, 92, 231, 0.25);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 3px 15px rgba(108, 92, 231, 0.35);
+  }
+}
+
+/* Mobile responsiveness for CTA */
+@media (max-width: 768px) {
+  .protocolScoreCta {
+    padding: 0.75rem 1rem;
+    margin: 0.5rem;
+  }
+  
+  .ctaHeader {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .ctaText h3 {
+    font-size: 0.9rem;
+  }
+  
+  .ctaText p {
+    font-size: 0.8rem;
+  }
+  
+  .ctaButton {
+    width: 100%;
+    justify-content: center;
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+    margin-left: 0;
+  }
+}

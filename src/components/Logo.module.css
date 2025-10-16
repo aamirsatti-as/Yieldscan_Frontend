@@ -1,0 +1,65 @@
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.logoContent {
+  display: flex;
+  justify-content: center ;
+  align-items: center;
+  flex-direction: column;
+}
+.logoContainer img {
+  width: auto;
+  margin-top: 2px;
+  height: 30px;
+}
+.slogan {
+  font-size: 12.5px !important;
+  font-weight: 300;
+  color: var(--text-primary) !important;
+  opacity: 0.8;
+  letter-spacing: 2px;
+  margin-top: -2px;
+  font-family: 'Oswald';
+}
+.title {
+  font-size: 22px;
+  font-weight: 800;
+  background: var(--text-primary);
+  font-family: 'Oswald';
+  /* linear-gradient(135deg, var(--primary-color), var(--secondary-color)); */
+  -webkit-background-clip: text;
+  color: var(--text-primary);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+  letter-spacing: 1.5px;
+}
+.title span {
+  font-weight: 300;
+
+}
+.logoLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Mobile styles - hide text and show only logo image */
+@media (max-width: 900px) {
+  .title {
+    display: none;
+  }
+  
+  .logoContainer {
+    gap: 0;
+  }
+  
+  .logoContainer img {
+    height: 32px;
+  }
+  
+  .slogan {
+    display: none;
+  }
+}
